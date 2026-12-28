@@ -1,6 +1,11 @@
+<img src="assets/smile-saver-logo.png" alt="Smile Saver Dental Clinic" width="320">
+
 # Smile Saver Dental Clinic
 
-> **Status:** ready, not live yet. Waiting for the doctor to choose the domain name.
+> ### ⏳ Waiting for the doctor to choose the domain
+> The website is built. It will go live once the clinic picks its domain name.
+
+![Front page](docs/front-page.png)
 
 Plain HTML, CSS and JavaScript. No build step. The database, logins and picture storage run on Supabase.
 
