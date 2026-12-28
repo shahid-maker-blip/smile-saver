@@ -1,5 +1,7 @@
 # Smile Saver Dental Clinic
 
+> **Status:** ready, not live yet. Waiting for the doctor to choose the domain name.
+
 Plain HTML, CSS and JavaScript. No build step. The database, logins and picture storage run on Supabase.
 
 Until `js/config.js` is filled in, the site runs in preview mode: sample content, no passwords, everything saved in one browser only.
@@ -9,7 +11,7 @@ Until `js/config.js` is filled in, the site runs in preview mode: sample content
 1. **Supabase**: create a new project. Open SQL Editor, paste all of `supabase/schema.sql`, press Run. Run it once only.
 2. **Keys**: in Supabase open Settings > API. Copy the Project URL and the `anon` public key into `js/config.js`. Never use the `service_role` key.
 3. **GitHub and Vercel**: push this folder to a new repo, then import it in Vercel. Framework: Other. Leave the build command empty.
-4. **Login links**: in Supabase open Authentication > URL Configuration and set Site URL to your Vercel address.
+4. **Login links**: in Supabase open Authentication > URL Configuration and set Site URL to your Vercel address. When the domain is connected, change Site URL to the domain.
 5. **Doctor accounts**: each doctor signs up on the site as a new patient and opens the link in their email. Then run this in the SQL Editor with their real emails:
 
 ```sql
